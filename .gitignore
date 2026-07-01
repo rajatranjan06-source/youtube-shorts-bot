@@ -1,0 +1,16 @@
+# Sensitive YouTube API credentials
+token.json
+client_secrets.json
+
+# Media files (prevents uploading heavy videos/audios to GitHub)
+scenes/
+*.mp4
+*.mp3
+*.jpg
+*.png
+*.jpeg
+
+# Python environment
+myenv/
+__pycache__/
+.env
